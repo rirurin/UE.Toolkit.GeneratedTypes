@@ -4,6 +4,7 @@ Generated classes and structs using [UE Toolkit](github.com/RyoTune/UE.Toolkit).
 
 ## Generated Types Available
 
+- **Clair Obscur: Expedition 33** (`UE.Toolkit.SandfallTypes`): Unreal Engine 5.4
 - **Life is Strange: Double Exposure** (`UE.Toolkit.ChronosTypes`): Unreal Engine 5.2
 - **Persona 3 Reload** (`UE.Toolkit.P3RTypes`): Unreal Engine 4.27
 - **Shin Megami Tensei V: Vengeance** (`UE.Toolkit.SMT5VTypes`): Unreal Engine 4.27

@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UE.Toolkit.ChronosTypes", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UE.Toolkit.SMT5VTypes", "UE.Toolkit.SMT5VTypes\UE.Toolkit.SMT5VTypes.csproj", "{707CE7BB-0B85-41A5-BC35-87FA2AAB3E14}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UE.Toolkit.SandfallTypes", "UE.Toolkit.SandfallTypes\UE.Toolkit.SandfallTypes.csproj", "{04161D71-B16F-5451-31DB-46BA61818E25}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{707CE7BB-0B85-41A5-BC35-87FA2AAB3E14}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{707CE7BB-0B85-41A5-BC35-87FA2AAB3E14}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{707CE7BB-0B85-41A5-BC35-87FA2AAB3E14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04161D71-B16F-5451-31DB-46BA61818E25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04161D71-B16F-5451-31DB-46BA61818E25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04161D71-B16F-5451-31DB-46BA61818E25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04161D71-B16F-5451-31DB-46BA61818E25}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
